@@ -1,0 +1,90 @@
+body{
+
+
+background-image: url(../images2/cv.png);
+
+
+ background-position: right top; 
+ background-attachment: fixed; 
+ 
+ 
+
+
+}
+
+
+
+
+
+
+
+#ftext{
+
+color: white;
+padding-bottom: 3%;
+
+font-style: italic;
+
+}
+
+
+
+
+/* *{
+
+
+padding-left: 0.2%;
+color: white;
+  text-shadow: 2px 2px 4px #000000;
+
+
+
+
+} */
+
+
+#web{
+
+color: white;
+padding-left: 0.2%;
+  text-shadow: 2px 2px 4px #000000;
+
+}
+
+
+
+#href{
+
+color: white;
+padding-left: 0.2%;
+  text-shadow: 2px 2px 4px #000000;
+
+
+}
+
+#pro{
+
+color: white;
+padding-left: 0.2%;
+  text-shadow: 2px 2px 4px #000000;
+
+}
+
+#em{
+
+color: white;
+padding-left: 0.2%;
+  text-shadow: 2px 2px 4px #000000;
+
+
+}
+
+#fm{
+
+color: white;
+  text-shadow: 2px 2px 4px #000000;
+
+padding-left: 0.2%;
+}
+
+
